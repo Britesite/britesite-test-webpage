@@ -81,7 +81,7 @@ export default async function HomePage({
 
         <div>
           <Image
-            src="/images/hero/bageri-cafe-disk.webp"
+            src="/images/hero/bageri-cafe-morgenlys.webp"
             alt={t("heroAlt")}
             width={1440}
             height={1440}
