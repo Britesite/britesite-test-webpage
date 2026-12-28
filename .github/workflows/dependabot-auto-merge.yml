@@ -90,12 +90,14 @@ jobs:
       # editing agent lands the commit after proving this request came from
       # this workflow (OIDC) and re-checking the commit is Dependabot's own,
       # directly on live. A site the agent does not manage (404) has no such
-      # ruleset and is merged here.
+      # ruleset and is merged here. The repo variable names the agent; a site
+      # set up from a cloud session cannot set one (the session's proxy refuses
+      # Actions paths), so the factory's agent is the default.
       - name: Merge verified security update
         if: steps.pr.outputs.eligible == 'true' && steps.pr.outputs.update-type != 'version-update:semver-major'
         env:
           GH_TOKEN: ${{ github.token }}
-          AGENT_ORIGIN: ${{ vars.WEBSITE_AGENT_ORIGIN }}
+          AGENT_ORIGIN: ${{ vars.WEBSITE_AGENT_ORIGIN || 'https://app.britesite.dk' }}
           HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
           NUMBER: ${{ steps.pr.outputs.number }}
         run: |
