@@ -60,12 +60,12 @@ export default async function HomePage({
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-linear-to-t from-neutral-950/85 via-neutral-950/70 via-75% to-neutral-950/35 md:bg-linear-to-r md:from-neutral-950/80 md:via-neutral-950/70 md:via-50% md:to-neutral-950/0"
+          className="absolute inset-0 -z-10 bg-linear-to-t from-neutral-950/85 via-neutral-950/70 via-75% to-neutral-950/35 md:bg-linear-to-r md:from-neutral-950/80 md:via-neutral-950/70 md:via-50% md:to-neutral-950/0 md:to-85%"
         />
-        <div className="mx-auto flex max-w-6xl flex-col justify-end px-4 pb-8 pt-24 sm:px-6 md:min-h-[36rem] md:justify-center md:py-16">
+        <div className="mx-auto flex max-w-6xl flex-col justify-end px-4 pb-8 pt-16 sm:px-6 md:min-h-[36rem] md:justify-center md:py-16">
           <div className="md:max-w-[55%]">
             <p className="text-sm font-semibold uppercase tracking-[0.14em] text-oak">{t("eyebrow")}</p>
-            <h1 className="mt-3 text-[2.75rem] leading-[1.05] text-white sm:text-6xl lg:text-7xl">{t("title")}</h1>
+            <h1 className="mt-3 hyphens-none text-[2.75rem] leading-[1.05] text-white sm:text-6xl">{t("title")}</h1>
             <p className="mt-5 max-w-xl text-lg leading-relaxed text-white sm:text-xl">{t("lead")}</p>
             <div className="mt-7 flex flex-wrap gap-3">
               <Link
