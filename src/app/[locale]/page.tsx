@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/routing";
-import { OpeningHours } from "@/components/OpeningHours";
 import { ReviewsCarousel } from "@/components/ReviewsCarousel";
 import { getPlaceholderDescription, isPlaceholder, placeholdersVisible } from "@/lib/placeholder";
 import { buildMetadata } from "@/lib/seo/metadata";
@@ -29,6 +28,8 @@ const REVIEWS = ["one", "two", "three", "four", "five"] as const;
 // In Preview a missing review shows its description as plain text so the design reads
 // true; on the live site such cards are filtered out above.
 const reviewText = (text: string) => getPlaceholderDescription(text) ?? text;
+
+const HOURS_COLUMNS = [["mon", "tueFri"], ["weekend"]] as const;
 
 const FACTS = ["seats", "glutenFree", "refill", "pay"] as const;
 
@@ -85,10 +86,22 @@ export default async function HomePage({
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-x-12 gap-y-6 px-4 py-8 sm:px-6 md:grid-cols-[24rem_1fr] md:items-center md:py-10">
+      <section className="mx-auto grid max-w-6xl gap-x-12 gap-y-6 px-4 py-8 sm:px-6 md:grid-cols-[24rem_1fr] md:items-center md:py-10 lg:grid-cols-[32rem_1fr]">
         <div className="rounded-2xl border border-oak bg-cream p-6">
           <h2 className="font-body text-sm font-semibold uppercase tracking-[0.14em] text-neutral-700">{info("hoursTitle")}</h2>
-          <OpeningHours className="mt-3 text-[1.0625rem]" />
+          {/* Weekdays left, weekend right; the time sits under the day until there is room beside it. */}
+          <div className="mt-3 grid grid-cols-2 text-[1.0625rem]">
+            {HOURS_COLUMNS.map((days) => (
+              <dl key={days[0]} className="space-y-2 first:pr-4 last:border-l last:border-oak last:pl-4 lg:space-y-1 lg:first:pr-6 lg:last:pl-6">
+                {days.map((day) => (
+                  <div key={day} className="lg:flex lg:justify-between lg:gap-4">
+                    <dt>{info(`hours.${day}.day`)}</dt>
+                    <dd className="font-medium tabular-nums">{info(`hours.${day}.time`)}</dd>
+                  </div>
+                ))}
+              </dl>
+            ))}
+          </div>
         </div>
         <div>
           <p className="text-[1.0625rem]">

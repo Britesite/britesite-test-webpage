@@ -47,7 +47,7 @@ or `mt-20`); cards pad 24–48 px.
 - **Photos:** rounded 16–20 px, `object-cover` at fixed aspect ratios (4/3, 3/2).
 - **Homepage hero:** full-width photo with eyebrow, h1, lead and buttons on top; a `neutral-950`
   gradient (from the left on desktop, from the bottom on phones) keeps the white text at AA. Hours
-  sit in a small cream box right below, with the address beside it (under it on phones).
+  sit in a small cream box right below, weekdays left and weekend right, with the address beside it (under it on phones).
 - **Menu list:** name (semibold) + one-line description, price right-aligned in tabular figures,
   oak dividers, a 2 px green rule under each section heading.
 - **Facts row:** 2 px green top rule, title + one sentence.
