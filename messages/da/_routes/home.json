@@ -1,30 +1,29 @@
 {
   "home": {
     "eyebrow": "Bagt i morges",
-    "title": "En god plads ved vinduet",
-    "lead": "Morgenmad, frokost og kage, vi har bagt samme morgen. Kom forbi, find en plads og få kaffe med fri påfyldning.",
+    "title": "Friskbagt morgenmad, frokost og kage i Odense",
+    "lead": "De første boller kommer i ovnen kl. 6, og kagerne bager vi selv hver dag. Find en plads ved vinduet, og få fri påfyldning på kaffe fra kanden.",
     "ctaMenu": "Se menuen",
     "ctaVisit": "Find vej",
-    "heroAlt": "Lyst cafélokale med to store buede vinduer, en lang grøn bænk og træborde med små planter",
-    "practicalTitle": "Åbent i dag?",
+    "heroAlt": "Lyst bageri og café med kanelsnegle og wienerbrød i en glasmontre på en lysegrøn disk, brød på en træhylde og en mørkegrøn bænk med træborde ved store vinduer",
     "practicalWalkIn": "Ingen bordbestilling – bare kom. Er I 6 eller flere, så ring gerne først.",
-    "offerTitle": "Det kommer man efter",
+    "offerTitle": "Hvad har du lyst til?",
     "offer": {
       "breakfast": {
         "title": "Morgenmad",
-        "text": "Grød, surdejsboller og en morgenmadstallerken med det hele. Serveres til kl. 11.30.",
+        "text": "Surdejsbolle med smør og ost, havregrød med æble og ristede hasselnødder eller en hel morgenmadstallerken. Serveres til kl. 11.30.",
         "price": "Fra 38 kr.",
         "alt": "Morgenmad på et træbord: toast med bær og yoghurt, en kop kaffe med mælk og en skål friske bær"
       },
       "cake": {
         "title": "Kage og kaffe",
-        "text": "Dagens kage står i montren fra morgenstunden. Kaffe fra kanden med fri påfyldning.",
+        "text": "Dagens kage står i montren fra morgenstunden, og der er altid en glutenfri. Kaffe fra kanden fylder vi gerne op igen.",
         "price": "Kage 45 kr.",
         "alt": "Et stykke krummekage på bagepapir ved siden af en cappuccino med latte art"
       },
       "lunch": {
         "title": "Frokost",
-        "text": "Dagens suppe, smørrebrød og en lun sandwich. Altid en vegansk ret. Kl. 11.30–14.30.",
+        "text": "Dagens suppe, smørrebrød på vores eget rugbrød eller en lun sandwich. Altid en vegansk ret. Serveres kl. 11.30–14.30.",
         "price": "Fra 95 kr.",
         "alt": "Lun sandwich med æg, skinke, ost og tomat på en hvid tallerken"
       },
@@ -32,8 +31,6 @@
     },
     "reviewsEyebrow": "Fra vores gæster",
     "reviewsTitle": "Det siger dem, der sidder ved vinduet",
-    "reviewsPrevious": "Forrige anmeldelse",
-    "reviewsNext": "Næste anmeldelse",
     "reviews": {
       "one": {
         "quote": "[NEEDS: Her kommer en rigtig anmeldelse fra en af jeres gæster, to eller tre sætninger om kaffen, kagen eller stemningen på caféen.]",
@@ -60,14 +57,14 @@
     "weekendTitle": "Kanelsnegle fra ovnen kl. 9",
     "weekendText": "Vi bager dem fra bunden hver weekendmorgen, med smør, kanel og lidt kardemomme. Når de er væk, er de væk – som regel ved middagstid.",
     "weekendAlt": "Bageplade med nybagte kanelsnegle, drysset med mel",
-    "factsTitle": "Godt at vide",
+    "factsTitle": "Godt at vide, før du kommer",
     "facts": {
       "seats": {
         "title": "28 pladser inde",
         "text": "Og 12 ude, når vejret er til det, fra april til september."
       },
       "glutenFree": {
-        "title": "Altid noget glutenfrit",
+        "title": "Glutenfrit og vegansk",
         "text": "Mindst én glutenfri kage og en vegansk frokostret hver dag."
       },
       "refill": {

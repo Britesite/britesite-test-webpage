@@ -25,6 +25,42 @@
     "teamTitle": "Vi er fire",
     "title": "Om Café Lærke"
   },
+  "cakes": {
+    "cake": {
+      "kinds": "[NEEDS: Hvilke lagkager man kan vælge mellem, fx med jordbær, chokolade eller en glutenfri, og om de koster forskelligt]",
+      "price": "Fra 395 kr.",
+      "text": "Vores lagkager er til 10–12 personer, og vi bager dem til den dag, I henter. Bestil senest tre dage før.",
+      "title": "Lagkager"
+    },
+    "ctaEmail": "Skriv en mail",
+    "ctaPhone": "Ring {phone}",
+    "ctaText": "Ring eller skriv, så finder vi en dag sammen.",
+    "ctaTitle": "Skal vi bage til jer?",
+    "howTitle": "Sådan bestiller du",
+    "imageAlt": "Lagkage med flødeskum og friske jordbær på et lyst kagefad, på et træbord ved et vindue",
+    "lead": "Vi bager lagkager til fødselsdage og andre dage, der skal fejres. Og mangler I et sted at samles, kan I låne vores baglokale på hverdage.",
+    "room": {
+      "food": "[NEEDS: Om man kan bestille kaffe, kage eller mad til et selskab i baglokalet, og hvad det koster]",
+      "price": "[NEEDS: Om det koster noget at låne baglokalet, og i givet fald hvad]",
+      "text": "Baglokalet har plads til 14 og kan lånes på hverdage efter kl. 14. Det passer til fødselsdage, barnedåb og møder.",
+      "title": "Baglokalet"
+    },
+    "steps": {
+      "one": {
+        "text": "Ring i åbningstiden, eller send en mail. Skriv gerne, om det gælder en lagkage, baglokalet eller begge dele.",
+        "title": "Ring eller skriv"
+      },
+      "three": {
+        "text": "Så er aftalen på plads. Lagkagen står klar til at hente på den dag, I har valgt.",
+        "title": "Vi bekræfter på mail"
+      },
+      "two": {
+        "text": "Hvor mange I bliver, hvilken dag det gælder, og om nogen har allergier.",
+        "title": "Fortæl os det vigtigste"
+      }
+    },
+    "title": "Lagkager og små selskaber"
+  },
   "contact": {
     "addressTitle": "Adresse",
     "cakePrice": "Lagkage til 10–12 personer fra 395 kr.",
@@ -35,6 +71,7 @@
     "emailTitle": "Mail",
     "lead": "Du behøver ikke bestille bord. Kom forbi, eller ring og skriv, hvis du vil bestille en lagkage eller låne baglokalet.",
     "mapTitle": "Her ligger vi",
+    "partyLink": "Læs mere om lagkager og selskaber",
     "partyText": "Baglokalet har plads til 14. Det kan lånes på hverdage efter kl. 14 til fødselsdage, barnedåb og møder. Skriv, så finder vi en dag.",
     "partyTitle": "Små selskaber",
     "phoneNote": "Vi tager telefonen i åbningstiden.",
@@ -82,6 +119,7 @@
   },
   "header": {
     "about": "Om os",
+    "cakes": "Lagkager og selskaber",
     "contact": "Kontakt",
     "home": "Forside",
     "menu": "Menu",
@@ -100,7 +138,7 @@
     "facts": {
       "glutenFree": {
         "text": "Mindst én glutenfri kage og en vegansk frokostret hver dag.",
-        "title": "Altid noget glutenfrit"
+        "title": "Glutenfrit og vegansk"
       },
       "pay": {
         "text": "Vi tager også kontanter, men helst kort.",
@@ -115,32 +153,31 @@
         "title": "28 pladser inde"
       }
     },
-    "factsTitle": "Godt at vide",
-    "heroAlt": "Lyst cafélokale med to store buede vinduer, en lang grøn bænk og træborde med små planter",
-    "lead": "Morgenmad, frokost og kage, vi har bagt samme morgen. Kom forbi, find en plads og få kaffe med fri påfyldning.",
+    "factsTitle": "Godt at vide, før du kommer",
+    "heroAlt": "Lyst bageri og café med kanelsnegle og wienerbrød i en glasmontre på en lysegrøn disk, brød på en træhylde og en mørkegrøn bænk med træborde ved store vinduer",
+    "lead": "De første boller kommer i ovnen kl. 6, og kagerne bager vi selv hver dag. Find en plads ved vinduet, og få fri påfyldning på kaffe fra kanden.",
     "offer": {
       "breakfast": {
         "alt": "Morgenmad på et træbord: toast med bær og yoghurt, en kop kaffe med mælk og en skål friske bær",
         "price": "Fra 38 kr.",
-        "text": "Grød, surdejsboller og en morgenmadstallerken med det hele. Serveres til kl. 11.30.",
+        "text": "Surdejsbolle med smør og ost, havregrød med æble og ristede hasselnødder eller en hel morgenmadstallerken. Serveres til kl. 11.30.",
         "title": "Morgenmad"
       },
       "cake": {
         "alt": "Et stykke krummekage på bagepapir ved siden af en cappuccino med latte art",
         "price": "Kage 45 kr.",
-        "text": "Dagens kage står i montren fra morgenstunden. Kaffe fra kanden med fri påfyldning.",
+        "text": "Dagens kage står i montren fra morgenstunden, og der er altid en glutenfri. Kaffe fra kanden fylder vi gerne op igen.",
         "title": "Kage og kaffe"
       },
       "link": "Se hele menuen",
       "lunch": {
         "alt": "Lun sandwich med æg, skinke, ost og tomat på en hvid tallerken",
         "price": "Fra 95 kr.",
-        "text": "Dagens suppe, smørrebrød og en lun sandwich. Altid en vegansk ret. Kl. 11.30–14.30.",
+        "text": "Dagens suppe, smørrebrød på vores eget rugbrød eller en lun sandwich. Altid en vegansk ret. Serveres kl. 11.30–14.30.",
         "title": "Frokost"
       }
     },
-    "offerTitle": "Det kommer man efter",
-    "practicalTitle": "Åbent i dag?",
+    "offerTitle": "Hvad har du lyst til?",
     "practicalWalkIn": "Ingen bordbestilling – bare kom. Er I 6 eller flere, så ring gerne først.",
     "reviews": {
       "five": {
@@ -165,10 +202,8 @@
       }
     },
     "reviewsEyebrow": "Fra vores gæster",
-    "reviewsNext": "Næste anmeldelse",
-    "reviewsPrevious": "Forrige anmeldelse",
     "reviewsTitle": "Det siger dem, der sidder ved vinduet",
-    "title": "En god plads ved vinduet",
+    "title": "Friskbagt morgenmad, frokost og kage i Odense",
     "weekendAlt": "Bageplade med nybagte kanelsnegle, drysset med mel",
     "weekendLabel": "Lørdag og søndag",
     "weekendText": "Vi bager dem fra bunden hver weekendmorgen, med smør, kanel og lidt kardemomme. Når de er væk, er de væk – som regel ved middagstid.",
@@ -330,6 +365,10 @@
     "about": {
       "description": "Café Lærke åbnede i 2020 i et hjørnelokale med store vinduer. Vi bager hver morgen og laver det meste fra bunden. Læs, hvem vi er, og hvordan vi arbejder.",
       "title": "Om os"
+    },
+    "cakes": {
+      "description": "Bestil lagkage til 10–12 personer fra 395 kr. hos Café Lærke i Odense C, eller lån vores baglokale til 14 gæster til fødselsdag, barnedåb eller møde.",
+      "title": "Lagkager og selskaber i Odense"
     },
     "contact": {
       "description": "Find Café Lærke i Odense C. Åbningstider, adresse, telefon og mail. Sådan bestiller du en lagkage, og sådan låner du baglokalet til et lille selskab.",

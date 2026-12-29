@@ -47,48 +47,54 @@ export default async function HomePage({
 
   return (
     <>
-      {/* Hero: words and the practical box first, the photo after. On a phone this
-          keeps the opening hours above the fold (design-direction.md §2). */}
-      <section className="mx-auto grid max-w-6xl items-center gap-8 px-4 pb-16 pt-8 sm:px-6 md:grid-cols-[1fr_1.05fr] md:gap-12 md:pt-14">
-        <div>
-          <p className="text-sm font-semibold uppercase tracking-[0.14em] text-cinnamon">{t("eyebrow")}</p>
-          <h1 className="mt-3 text-[2.75rem] leading-[1.05] text-neutral-950 sm:text-6xl lg:text-7xl">{t("title")}</h1>
-          <p className="mt-5 max-w-xl text-lg leading-relaxed text-neutral-800 sm:text-xl">{t("lead")}</p>
-          <div className="mt-7 flex flex-wrap gap-3">
-            <Link
-              href="/menu"
-              className="rounded-[999px] bg-accent px-6 py-3 text-lg font-medium text-white transition-colors hover:bg-accent-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            >
-              {t("ctaMenu")}
-            </Link>
-            <Link
-              href="/kontakt"
-              className="rounded-[999px] border border-accent px-6 py-3 text-lg font-medium text-accent transition-colors hover:bg-cream focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            >
-              {t("ctaVisit")}
-            </Link>
-          </div>
-
-          <div className="mt-8 max-w-md rounded-2xl border border-oak bg-cream p-5">
-            <h2 className="font-body text-sm font-semibold uppercase tracking-[0.14em] text-neutral-700">{t("practicalTitle")}</h2>
-            <OpeningHours className="mt-3 text-[1.0625rem]" />
-            <p className="mt-4 border-t border-oak pt-4 text-[1.0625rem]">
-              {info("street")}, {info("city")}
-            </p>
-            <p className="mt-2 text-neutral-700">{t("practicalWalkIn")}</p>
+      {/* Hero: full-width photo with the words on top. The dark gradient keeps the white
+          text readable over the bright windows; the photo stays clear on the right. */}
+      <section className="relative isolate overflow-hidden bg-neutral-950">
+        <Image
+          src="/images/hero/bageri-cafe-morgenlys.webp"
+          alt={t("heroAlt")}
+          fill
+          priority
+          sizes="(min-width: 768px) 100vw, 160vw"
+          className="-z-20 object-cover object-[75%_60%] md:object-[center_55%]"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-linear-to-t from-neutral-950/85 via-neutral-950/70 via-75% to-neutral-950/35 md:bg-linear-to-r md:from-neutral-950/80 md:via-neutral-950/70 md:via-50% md:to-neutral-950/0 md:to-85%"
+        />
+        <div className="mx-auto flex max-w-6xl flex-col justify-end px-4 pb-8 pt-16 sm:px-6 md:min-h-[36rem] md:justify-center md:py-16">
+          <div className="md:max-w-[55%]">
+            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-oak">{t("eyebrow")}</p>
+            <h1 className="mt-3 hyphens-none text-[2.75rem] leading-[1.05] text-white sm:text-6xl">{t("title")}</h1>
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-white sm:text-xl">{t("lead")}</p>
+            <div className="mt-7 flex flex-wrap gap-3">
+              <Link
+                href="/menu"
+                className="rounded-[999px] border border-accent bg-accent px-6 py-3 text-lg font-medium text-white transition-colors hover:bg-accent-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                {t("ctaMenu")}
+              </Link>
+              <Link
+                href="/kontakt"
+                className="rounded-[999px] border border-background bg-background px-6 py-3 text-lg font-medium text-accent transition-colors hover:bg-cream focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              >
+                {t("ctaVisit")}
+              </Link>
+            </div>
           </div>
         </div>
+      </section>
 
+      <section className="mx-auto grid max-w-6xl gap-x-12 gap-y-6 px-4 py-8 sm:px-6 md:grid-cols-[24rem_1fr] md:items-center md:py-10">
+        <div className="rounded-2xl border border-oak bg-cream p-6">
+          <h2 className="font-body text-sm font-semibold uppercase tracking-[0.14em] text-neutral-700">{info("hoursTitle")}</h2>
+          <OpeningHours className="mt-3 text-[1.0625rem]" />
+        </div>
         <div>
-          <Image
-            src="/images/hero/vinduespladser.jpg"
-            alt={t("heroAlt")}
-            width={2000}
-            height={1662}
-            priority
-            sizes="(min-width: 1152px) 560px, (min-width: 768px) 50vw, 100vw"
-            className="aspect-[4/3] w-full rounded-[20px] object-cover object-[60%_center] md:aspect-[5/6]"
-          />
+          <p className="text-[1.0625rem]">
+            {info("street")}, {info("city")}
+          </p>
+          <p className="mt-2 text-neutral-700">{t("practicalWalkIn")}</p>
         </div>
       </section>
 
@@ -128,7 +134,7 @@ export default async function HomePage({
                 quote: reviewText(t(`reviews.${r}.quote`)),
                 author: reviewText(t(`reviews.${r}.author`)),
               }))}
-              labels={{ region: t("reviewsTitle"), previous: t("reviewsPrevious"), next: t("reviewsNext") }}
+              labels={{ region: t("reviewsTitle") }}
             />
           </div>
         </section>
