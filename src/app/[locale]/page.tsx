@@ -85,8 +85,8 @@ export default async function HomePage({
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-6xl gap-x-12 gap-y-6 px-4 py-8 sm:px-6 md:grid-cols-[1fr_24rem] md:items-center md:py-10">
-        <div className="rounded-2xl border border-oak bg-cream p-6 md:order-last">
+      <section className="mx-auto grid max-w-6xl gap-x-12 gap-y-6 px-4 py-8 sm:px-6 md:grid-cols-[24rem_1fr] md:items-center md:py-10">
+        <div className="rounded-2xl border border-oak bg-cream p-6">
           <h2 className="font-body text-sm font-semibold uppercase tracking-[0.14em] text-neutral-700">{info("hoursTitle")}</h2>
           <OpeningHours className="mt-3 text-[1.0625rem]" />
         </div>
