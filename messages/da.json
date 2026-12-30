@@ -29,16 +29,16 @@
     "cake": {
       "kinds": "[NEEDS: Hvilke lagkager man kan vælge mellem, fx med jordbær, chokolade eller en glutenfri, og om de koster forskelligt]",
       "price": "Fra 395 kr.",
-      "text": "Vores lagkager er til 10–12 personer, og vi bager dem til den dag, I henter. Bestil senest tre dage før.",
+      "text": "Vores lagkager er til 10–12 personer, og vi bager dem til den dag, du henter. Bestil senest tre dage før.",
       "title": "Lagkager"
     },
     "ctaEmail": "Skriv en mail",
     "ctaPhone": "Ring {phone}",
     "ctaText": "Ring eller skriv, så finder vi en dag sammen.",
-    "ctaTitle": "Skal vi bage til jer?",
+    "ctaTitle": "Skal vi bage til dig?",
     "howTitle": "Sådan bestiller du",
     "imageAlt": "Lagkage med flødeskum og friske jordbær på et lyst kagefad, på et træbord ved et vindue",
-    "lead": "Vi bager lagkager til fødselsdage og andre dage, der skal fejres. Og mangler I et sted at samles, kan I låne vores baglokale på hverdage.",
+    "lead": "Vi bager lagkager til fødselsdage og andre dage, der skal fejres. Og mangler du et sted at samles, kan du låne vores baglokale på hverdage.",
     "room": {
       "food": "[NEEDS: Om man kan bestille kaffe, kage eller mad til et selskab i baglokalet, og hvad det koster]",
       "price": "[NEEDS: Om det koster noget at låne baglokalet, og i givet fald hvad]",
@@ -51,11 +51,11 @@
         "title": "Ring eller skriv"
       },
       "three": {
-        "text": "Så er aftalen på plads. Lagkagen står klar til at hente på den dag, I har valgt.",
+        "text": "Så er aftalen på plads. Lagkagen står klar til at hente på den dag, du har valgt.",
         "title": "Vi bekræfter på mail"
       },
       "two": {
-        "text": "Hvor mange I bliver, hvilken dag det gælder, og om nogen har allergier.",
+        "text": "Hvor mange gæster du får, hvilken dag det gælder, og om nogen har allergier.",
         "title": "Fortæl os det vigtigste"
       }
     },
@@ -64,7 +64,7 @@
   "contact": {
     "addressTitle": "Adresse",
     "cakePrice": "Lagkage til 10–12 personer fra 395 kr.",
-    "cakeText": "Ring eller skriv senest tre dage før. Fortæl, hvor mange I bliver, hvilken dag I vil hente, og om der er allergier. Vi bekræfter på mail.",
+    "cakeText": "Ring eller skriv senest tre dage før. Fortæl, hvor mange gæster du får, hvilken dag du vil hente, og om der er allergier. Vi bekræfter på mail.",
     "cakeTitle": "Bestil en lagkage",
     "directions": "Fem minutters gang fra banegården. Cykelparkering lige uden for døren.",
     "emailNote": "Vi svarer inden for en dag.",
@@ -178,7 +178,7 @@
       }
     },
     "offerTitle": "Hvad har du lyst til?",
-    "practicalWalkIn": "Ingen bordbestilling – bare kom. Er I 6 eller flere, så ring gerne først.",
+    "practicalWalkIn": "Ingen bordbestilling – bare kom. Kommer du i en gruppe på 6 eller flere, så ring gerne først.",
     "reviews": {
       "five": {
         "author": "[NEEDS: Gæstens fornavn]",
