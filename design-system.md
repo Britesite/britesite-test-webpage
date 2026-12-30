@@ -28,9 +28,9 @@ green of the front door, light oak, and a menu you can read standing in the stre
 `neutral-500` and lighter are for decoration only, never text.
 
 ## Typography
-- **Fraunces** (`--font-display-family`, `font-display`) for h1–h6 at weight 400, optical size and
+- **Fraunces** (`--font-display-family`, `font-display`) for h1–h6 at weight 500, optical size and
   SOFT axes on; letter-spacing −0.01em.
-- **Figtree** (`--font-body-family`, `font-body`) for everything else; prices use `tabular-nums`.
+- **Figtree** (`--font-body-family`, `font-body`) for everything else at weight 500; `font-medium` is 600 (prices, buttons, links); prices use `tabular-nums`.
 - Both through `next/font/google` in `src/app/[locale]/layout.tsx`, latin + latin-ext.
 - Scale: h1 2.75rem phone → 4.5rem desktop (home), 3rem → 4.5rem inner pages; h2 2.25–3rem;
   h3 1.5rem; body 17–20 px with `leading-relaxed`; small uppercase labels 0.875rem, tracking 0.14em.

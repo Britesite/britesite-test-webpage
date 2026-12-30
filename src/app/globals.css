@@ -70,6 +70,9 @@
   --font-display: var(--font-display-family, Georgia), Georgia, serif;
   --font-body: var(--font-body-family, system-ui);
   --font-mono: var(--font-mono-family, monospace);
+
+  /* Body text is 500, so prices, buttons and links step up to stay distinct */
+  --font-weight-medium: 600;
 }
 
 /* Element defaults live in `@layer base` so every Tailwind utility (which
@@ -97,13 +100,14 @@ body {
      page silently renders in system fonts with a green build. Read at the
      element, the primitive inherits from wherever the class was put. */
   font-family: var(--font-body-family, system-ui), system-ui, sans-serif;
+  font-weight: 500;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display-family, Georgia), Georgia, serif;
-  font-weight: 400;
+  font-weight: 500;
   letter-spacing: -0.01em;
   /* Danish and German compounds ("Højtryksstøbning") are wider than a phone at
      display sizes. Hyphenate them by <html lang>, instead of overflowing or
